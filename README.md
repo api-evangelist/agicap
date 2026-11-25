@@ -204,6 +204,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Agicap Suppliers V1 Overlay](https://apis.io/overlays/agicap/agicap-suppliers-v1-overlay/)
 - [Agicap Treasury Bank Journal V1 Overlay](https://apis.io/overlays/agicap/agicap-treasury-bank-journal-v1-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agicap API Rules](https://apis.io/rules/agicap/agicap-rules/)
+
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -225,6 +231,12 @@ Published plans, tiers and prices.
 
 - [Agicap Plans Pricing](https://apis.io/plans/agicap/agicap-plans-pricing/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Agicap Finops](https://apis.io/finops/agicap/agicap-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -244,18 +256,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 51.3** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
 | Contract quality | 56.2 |
-| Contract governance | 18.2 |
-| Operational transparency | 34.2 |
+| Contract governance | 31.8 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 25.6 |
-| Access clarity | 47.4 |
+| Access clarity | 46.8 |
 
-**Agent readiness 42.7** — agent-ready (gated down from agent-native)
+**Agent readiness 41.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -280,6 +292,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 46.5** — Banking & Open Finance
 
