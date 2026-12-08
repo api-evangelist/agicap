@@ -89,7 +89,6 @@ Everything profiled for Agicap is published on APIs.io rather than in this repos
 - [Agicap Client Invoices API](https://apis.io/apis/agicap/agicap-client-invoices-api/) — The Client Invoices API from Agicap — 2 operation(s) for client invoices.
 - [Agicap Client Quotes API](https://apis.io/apis/agicap/agicap-client-quotes-api/) — The Client Quotes API from Agicap — 2 operation(s) for client quotes.
 - [Agicap Clients API](https://apis.io/apis/agicap/agicap-clients-api/) — The Clients API from Agicap — 1 operation(s) for clients.
-- [Agicap Connections API](https://apis.io/apis/agicap/agicap-connections-api/) — The Connections API from Agicap — 6 operation(s) for connections.
 - [Agicap Cookies API](https://apis.io/apis/agicap/agicap-cookies-api/) — The Cookies API from Agicap — 4 operation(s) for cookies.
 - [Agicap Credit limit API](https://apis.io/apis/agicap/agicap-credit-limit-api/) — The Credit limit API from Agicap — 1 operation(s) for credit limit.
 - [Agicap Delivery Notes API](https://apis.io/apis/agicap/agicap-delivery-notes-api/) — The Delivery Notes API from Agicap — 1 operation(s) for delivery notes.
@@ -112,7 +111,6 @@ Everything profiled for Agicap is published on APIs.io rather than in this repos
 - [Agicap Manage beneficiaries API](https://apis.io/apis/agicap/agicap-manage-beneficiaries-api/) — The Manage beneficiaries API from Agicap — 4 operation(s) for manage beneficiaries.
 - [Agicap Proforma Invoices API](https://apis.io/apis/agicap/agicap-proforma-invoices-api/) — The Proforma Invoices API from Agicap — 2 operation(s) for proforma invoices.
 - [Agicap Purchase journal API](https://apis.io/apis/agicap/agicap-purchase-journal-api/) — The Purchase journal API from Agicap — 2 operation(s) for purchase journal.
-- [Agicap Purchase Orders API](https://apis.io/apis/agicap/agicap-purchase-orders-api/) — The Purchase Orders API from Agicap — 3 operation(s) for purchase orders.
 - [Agicap Redirects API](https://apis.io/apis/agicap/agicap-redirects-api/) — The Redirects API from Agicap — 4 operation(s) for redirects.
 - [Agicap Request inspection API](https://apis.io/apis/agicap/agicap-request-inspection-api/) — The Request inspection API from Agicap — 3 operation(s) for request inspection.
 - [Agicap Response formats API](https://apis.io/apis/agicap/agicap-response-formats-api/) — The Response formats API from Agicap — 9 operation(s) for response formats.
@@ -126,6 +124,8 @@ Everything profiled for Agicap is published on APIs.io rather than in this repos
 - [Agicap Suppliers API](https://apis.io/apis/agicap/agicap-suppliers-api/) — The Suppliers API from Agicap — 3 operation(s) for suppliers.
 - [Agicap User rights API](https://apis.io/apis/agicap/agicap-user-rights-api/) — The User rights API from Agicap — 1 operation(s) for user rights.
 - [Agicap Webhooks API](https://apis.io/apis/agicap/agicap-webhooks-api/) — The webhooks API from Agicap — 5 operation(s) for webhooks.
+- [Agicap Connections API](https://apis.io/apis/agicap/agicap-connections-api/) — The Connections API from Agicap, for connections.
+- [Agicap Purchase Orders API](https://apis.io/apis/agicap/agicap-purchase-orders-api/) — The Purchase Orders API from Agicap, for purchase orders.
 
 ### Published properties
 
@@ -148,6 +148,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Agicap Agentic Access](https://apis.io/agentic-access/agicap/agicap-agentic-access/)
+
+#### JSON Schema (134)
+
+The data models the API reads and writes.
+
+- [AccessTokenRequest](https://apis.io/schemas/agicap/agicap-access-token-request/)
+- [AccessTokenResponse](https://apis.io/schemas/agicap/agicap-access-token-response/)
+- [AccountReportSummaryPagedResult](https://apis.io/schemas/agicap/agicap-account-report-summary-paged-result/)
+- [AccountSummaryPagedResult](https://apis.io/schemas/agicap/agicap-account-summary-paged-result/)
+- [AccruedInterestsByCurrency](https://apis.io/schemas/agicap/agicap-accrued-interests-by-currency-response/)
+- [AcknowledgementResult](https://apis.io/schemas/agicap/agicap-acknowledgement-result/)
+- [AddClientAddressesRequest](https://apis.io/schemas/agicap/agicap-add-client-addresses-request/)
+- [AddClientAddressesResponse](https://apis.io/schemas/agicap/agicap-add-client-addresses-response/)
+- [AnalyticalAxesResponsePublicApiDto](https://apis.io/schemas/agicap/agicap-analytical-axes-response-public-api-dto/)
+- [AssignUsersToClientsByExternalIdRequest](https://apis.io/schemas/agicap/agicap-assign-users-to-clients-by-external-id-request/)
+- [AssignUsersToClientsByExternalIdResponse](https://apis.io/schemas/agicap/agicap-assign-users-to-clients-by-external-id-response/)
+- [BankFileSummaryPagedResult](https://apis.io/schemas/agicap/agicap-bank-file-summary-paged-result/)
+- [BulkAnalyticalAxesReportPublicApiDto](https://apis.io/schemas/agicap/agicap-bulk-analytical-axes-report-public-api-dto/)
+- [BulkCreateAnalyticalAxesPublicApiRequest](https://apis.io/schemas/agicap/agicap-bulk-create-analytical-axes-public-api-request/)
+- [BulkDeleteAnalyticalAxesPublicApiRequest](https://apis.io/schemas/agicap/agicap-bulk-delete-analytical-axes-public-api-request/)
+- [BulkUpdateAnalyticalAxesPublicApiRequest](https://apis.io/schemas/agicap/agicap-bulk-update-analytical-axes-public-api-request/)
+- [CausalesRequestDto](https://apis.io/schemas/agicap/agicap-causales-request-dto/)
+- [Page](https://apis.io/schemas/agicap/agicap-client-credit-note-dto-page-dto/)
+- [Page](https://apis.io/schemas/agicap/agicap-client-invoice-dto-page-dto/)
+- [Page](https://apis.io/schemas/agicap/agicap-client-invoice-dto-v2-page-dto/)
+- [Page](https://apis.io/schemas/agicap/agicap-client-quote-dto-page-dto/)
+- [Connection](https://apis.io/schemas/agicap/agicap-connection-dto/)
+- [ConnectionSummary](https://apis.io/schemas/agicap/agicap-connection-summary/)
+- [ConnectionSummaryPagedResult](https://apis.io/schemas/agicap/agicap-connection-summary-paged-result/)
+- [ConnectionToCreate](https://apis.io/schemas/agicap/agicap-connection-to-create/)
+- …and 109 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Agicap Context](https://apis.io/jsonld/agicap/agicap-context/)
 
 #### Collections (104)
 
@@ -247,6 +284,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://api.agicap.com/apis)
 - [Pricing](https://agicap.com/en/pricing/)
 - [Sign up](https://app.agicap.com/)
+- [Support](https://agicap.com/en-us/support/)
 - [Blog](https://agicap.com/en/blog/)
 - [Security](https://agicap.com/en/bug-bounty/)
 - [Compliance](https://trust.agicap.com/)
@@ -256,12 +294,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.3** — developing · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 51.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 56.2 |
+| Contract quality | 56.3 |
 | Contract governance | 31.8 |
 | Operational transparency | 31.0 |
 | Developer ergonomics | 25.6 |
@@ -280,7 +318,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -296,6 +334,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 46.5** — Banking & Open Finance
 
