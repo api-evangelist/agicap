@@ -217,29 +217,36 @@ Postman and Open Collection request collections.
 - [Clients AR Account reports Financial investments API](https://apis.io/collections/agicap/open-agicap-financial-investments-api/)
 - …and 79 more published on APIs.io
 
-#### Overlays (19)
+#### Overlays (70)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Agicap Account Reports Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-account-reports-api-phrasing-overlay/)
+- [Agicap Accrued Interests Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-accrued-interests-api-phrasing-overlay/)
+- [Agicap Analytical Plan Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-analytical-plan-api-phrasing-overlay/)
+- [Agicap Anything Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-anything-api-phrasing-overlay/)
 - [Agicap Ar Clients V1 Overlay](https://apis.io/overlays/agicap/agicap-ar-clients-v1-overlay/)
 - [Agicap Auth V1 Overlay](https://apis.io/overlays/agicap/agicap-auth-v1-overlay/)
+- [Agicap Authentication Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-authentication-api-phrasing-overlay/)
+- [Agicap Bank Accounts Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-bank-accounts-api-phrasing-overlay/)
+- [Agicap Bank Files Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-bank-files-api-phrasing-overlay/)
 - [Agicap Banking Documents V1 Overlay](https://apis.io/overlays/agicap/agicap-banking-documents-v1-overlay/)
 - [Agicap Business Documents V1 Overlay](https://apis.io/overlays/agicap/agicap-business-documents-v1-overlay/)
 - [Agicap Business Documents V2 Overlay](https://apis.io/overlays/agicap/agicap-business-documents-v2-overlay/)
+- [Agicap Card Expenses Bank Journal Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-card-expenses-bank-journal-api-phrasing-overlay/)
 - [Agicap Card Expenses Bank Journal V1 Overlay](https://apis.io/overlays/agicap/agicap-card-expenses-bank-journal-v1-overlay/)
+- [Agicap Causales Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-causales-api-phrasing-overlay/)
 - [Agicap Chart Of Accounts V1 Overlay](https://apis.io/overlays/agicap/agicap-chart-of-accounts-v1-overlay/)
+- [Agicap Client Addresses Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-client-addresses-api-phrasing-overlay/)
+- [Agicap Client Credit Notes Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-client-credit-notes-api-phrasing-overlay/)
+- [Agicap Client Invoices Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-client-invoices-api-phrasing-overlay/)
+- [Agicap Client Quotes Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-client-quotes-api-phrasing-overlay/)
 - [Agicap Client Risk V1 Overlay](https://apis.io/overlays/agicap/agicap-client-risk-v1-overlay/)
-- [Agicap Einvoicing V1 Overlay](https://apis.io/overlays/agicap/agicap-einvoicing-v1-overlay/)
-- [Agicap Events V1 Overlay](https://apis.io/overlays/agicap/agicap-events-v1-overlay/)
-- [Agicap Financial Investments V1 Overlay](https://apis.io/overlays/agicap/agicap-financial-investments-v1-overlay/)
-- [Agicap Httpbin V1 Overlay](https://apis.io/overlays/agicap/agicap-httpbin-v1-overlay/)
-- [Agicap Intragroup Financing V1 Overlay](https://apis.io/overlays/agicap/agicap-intragroup-financing-v1-overlay/)
-- [Agicap Invoices Management V1 Overlay](https://apis.io/overlays/agicap/agicap-invoices-management-v1-overlay/)
-- [Agicap Organizations V1 Overlay](https://apis.io/overlays/agicap/agicap-organizations-v1-overlay/)
-- [Agicap Payments V2 Overlay](https://apis.io/overlays/agicap/agicap-payments-v2-overlay/)
-- [Agicap Purchase Journal V1 Overlay](https://apis.io/overlays/agicap/agicap-purchase-journal-v1-overlay/)
-- [Agicap Suppliers V1 Overlay](https://apis.io/overlays/agicap/agicap-suppliers-v1-overlay/)
-- [Agicap Treasury Bank Journal V1 Overlay](https://apis.io/overlays/agicap/agicap-treasury-bank-journal-v1-overlay/)
+- [Agicap Clients Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-clients-api-phrasing-overlay/)
+- [Agicap Connections Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-connections-api-phrasing-overlay/)
+- [Agicap Cookies Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-cookies-api-phrasing-overlay/)
+- [Agicap Credit Limit Api Phrasing Overlay](https://apis.io/overlays/agicap/agicap-credit-limit-api-phrasing-overlay/)
+- …and 45 more published on APIs.io
 
 #### Governance rules (1)
 
