@@ -131,11 +131,12 @@ Everything profiled for Agicap is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Agicap Events Webhooks](https://apis.io/asyncapis/agicap/agicap-events-webhooks/)
+- [Agicap Webhooks](https://apis.io/asyncapis/agicap/agicap-webhooks/)
 
 #### MCP servers (1)
 
@@ -274,6 +275,12 @@ The permissions the API asks for.
 Published plans, tiers and prices.
 
 - [Agicap Plans Pricing](https://apis.io/plans/agicap/agicap-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Agicap Rate Limits](https://apis.io/rate-limits/agicap/agicap-rate-limits/)
 
 #### FinOps (1)
 
